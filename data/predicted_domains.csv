@@ -1,0 +1,4 @@
+domain,ttl_avg,unique_ips,entropy,length,prediction,prediction_label
+a9d8s7.com,30,80,3.169925001442312,9,1,Malicious ⚠️
+google.com,300,3,2.4193819456463714,9,0,Benign ✅
+badflux.biz,20,100,3.1219280948873624,10,1,Malicious ⚠️
